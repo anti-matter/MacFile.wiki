@@ -1,4 +1,4 @@
-# How to setup
+### Installing the server
 
 ### **Configuring the server and sharing volumes to Macintosh clients**
 
