@@ -14,3 +14,4 @@ When clicking on the AFP Server icon, the main configuration window will open.
 
 ![afp_main](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/63c48cc0-1563-4a92-a4ff-2189d1294989)
 
+_NOTE: Starting with Windows 10 build 1709, network guest access is disabled. This means that the **Enable guests to logon** checkbox does not work and guests cannot logon, even if the box is checked._
