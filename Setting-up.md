@@ -1,5 +1,9 @@
 ### Installing the server
 
+To install, just open the "AFP Server Installer.exe" file you downloaded from the release section.
+
+_NOTE: you will require administrative privileges to install the server as well as each time you start the application thereafter._
+
 ### **Configuring the server and sharing volumes to Macintosh clients**
 
 Once the server has been installed, it should be automatically started. To configure the server, click on its icon located in the system tray.
