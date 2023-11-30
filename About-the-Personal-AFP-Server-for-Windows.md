@@ -23,7 +23,14 @@ _NOTE: The server was designed for personal use on a local network only. Use at 
 
 ## **Accessing shares from the Mac**
 
-To access shares you have shared out using the Personal AFP Server, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X).
+To access shares you have shared out using the Personal AFP Server, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X). On MacOS, use the **Server IP Address** button in the chooser to enter your Windows computer's IP address.
+
+![chooser_ip](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0b327184-eecb-4172-908f-80ebc4652418)
+
+Enter your credentials.
 
 ![chooser](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/8477b26f-26b2-4047-81a6-38e0a11e0415)
 
+Finally, choose the volume(s) you wish to mount.
+
+![volumes](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/de83bdab-4fa7-4d3b-a02e-9ee7c1084274)
