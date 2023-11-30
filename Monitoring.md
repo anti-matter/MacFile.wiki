@@ -1,4 +1,4 @@
-About monitoring...
+### **Monitoring AFP Server Activity**
 
 You can view current data about AFP sessions by using the Windows PerfMon MMC panel (found in Windows Tools from the start menu). From there, you can add the AfpServer counters to any PerfMon view.
 

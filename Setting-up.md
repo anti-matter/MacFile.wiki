@@ -4,6 +4,8 @@ To install, just open the **AFP Server Installer.exe** file you downloaded from 
 
 _NOTE: you will require administrative privileges to install the server as well as each time you start the application thereafter._
 
+If you want the AFP server to start each time Windows boots, then you will have manually add it to the startup group. I am considering adding this automatically in a future release.
+
 ### **Configuring the server and sharing volumes to Macintosh clients**
 
 Once the server has been installed, it should be automatically started. To configure the server, click on its icon located in the system tray.
@@ -16,4 +18,22 @@ When clicking on the AFP Server icon, the main configuration window will open.
 
 Shared volumes that appear to Mac clients are actually just folders designated as AFP shares on the Windows server. To share a new folder, click **New** and choose the folder you want to share in the selection dialog. To remove, just select the share in the share list and press the **Remove** button.
 
+### **Managing user access**
+
+User access to AFP shares is managed the same way you would manage access to SMB file shares to Windows users. i.e. use the Windows user management and folder access tools. The AFP Server uses the built-in Windows access and permissions capabilities, so however the shared folder(s) are configured for access in Windows, is how they we will be available to Mac users.
+
+The AFP server supports authentication to Windows accounts. Supported methods are Cleartext (for older clients) and DHCAST128 which provides encrypted password authentication. You can disable Cleartext authentication by checking the **Disaable clear text logins/require encryption** checkbox (recommended).
+
+_NOTE: It is HIGHLY recommended that you do NOT use Cleartext authentication on public networks. Using Cleartext, your password is passed in the clear to the AFP server, so it can be intercepted easily._
+
 _NOTE: Starting with Windows 10 build 1709, network guest access is disabled. This means that the **Enable guests to login** checkbox does not work and guests cannot logon, even if the box is checked._
+
+_NOTE: Windows no longer allows non-admin remote users to have write access. This means that only users who have admin priveledges have both read AND write access to any file share._
+
+### **Login Messages**
+
+If you want users to see a message each time they log into your server, then you can do so just by entering it in the **Login Message** edit box.
+
+### **Shutting down the server**
+
+You can shutdown the server by pressing the **Shutdown Server** button. Doing so will send a message to all connected clients that the server is going offline so they can gracefully unmount any mounted shares.
