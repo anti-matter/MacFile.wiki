@@ -21,7 +21,7 @@ Here are some details you may find interesting about how the server was develope
 
 _NOTE: The server was designed for personal use on a local network only. Use at your own risk!_
 
-## **Accessing shares from the Mac**
+### **Accessing shares from the Mac**
 
 To access shares you have shared out using the Personal AFP Server, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X). On MacOS, use the **Server IP Address** button in the chooser to enter your Windows computer's IP address.
 
