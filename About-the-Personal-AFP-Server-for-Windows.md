@@ -15,7 +15,7 @@ Here are some details you may find interesting about how the server was develope
 - The server is developed using C++
 - Windows NTFS file streams are used to accomodate the different "forks" of a Macintosh file. The streams are also used to hold other metadata for the Macintosh files, such as FinderInfo and character mapping tables for mapping Macintosh file names between Mac and Windows.
 - The server can maintain an unlimited number of Macintosh client connections. However, the server was ultimately designed to serve as a personal file server, so I would not try to accomodate more than a few connections simultaneously as large numbers of simultaneious connections have not been thoroughly tested.
-- The server uses the built-in file and user security model on the Windows client. So, Macintosh clients can only do to your file system what you configured the Windows file system to allow or deny. As a general rule however, it is not recommended to put your server on the internet or questionable public networks as there has not been extensive testing performed on the security of the server.
+- The server uses the built-in file and user security model on the Windows client. So, Macintosh clients can only do to your file system what you configured the Windows file system to allow or deny for specific users. As a general rule however, it is not recommended to put your server on the internet or questionable public networks as there has not been extensive testing performed on the security of the server.
 - Apple Filing Protocol (AFP) versions 2.2 through 3.2 are supported (mostly).
 - Only AFP over TCP/IP is supported, AppleTalk connections are not, sorry.
 
