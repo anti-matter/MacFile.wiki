@@ -20,3 +20,10 @@ Here are some details you may find interesting about how the server was develope
 - Only AFP over TCP/IP is supported, AppleTalk connections are not, sorry.
 
 _NOTE: The server was designed for personal use on a local network only. Use at your own risk!_
+
+## **Accessing shares from the Mac**
+
+To access shares you have shared out using the Personal AFP Server, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X).
+
+![chooser](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/8477b26f-26b2-4047-81a6-38e0a11e0415)
+
