@@ -42,7 +42,11 @@ You can shutdown the server by pressing the **Shutdown Server** button. Doing so
 
 ### **Creating a "Drop Folder"**
 
-It is possible to set permissions on a folder so that users can drop files onto it to upload them to the server, but will not have access to view the folder's contents. To setup, from Windows File Explorer:
+It is possible to set permissions on a folder so that users can drop files onto it in order to upload them to the server, but will not have access to view the folder's contents to see what others have uploaded. The image below shows what a drop folder looks like in the Mac's Finder - a folder with a belt around it and a downward pointing arrow.
+
+![dropfolder](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/8973c6fa-f805-4f56-896a-1e6b668678d0)
+
+To setup, from Windows File Explorer:
 - Select the folder you wish to become a drop folder, then right-click and select Properties
 - Select the user or group you wish limit actions on this folder to only writing
 - Select Advanced
