@@ -49,7 +49,10 @@ It is possible to set permissions on a folder so that users can drop files onto 
 To setup, from Windows File Explorer:
 - Select the folder you wish to become a drop folder, then right-click and select Properties
 - Select the user or group you wish limit actions on this folder to only writing
-- Select Advanced
-- Then, set the permissions like the example below 
+- Select Advanced, Add, then "Show advanced permissions" in the top right corner.
 
 ![DropFolderConfig](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0dc5f541-7d33-45f9-8793-6db877456447)
+
+- Then, set the advanced permissions like the example below, make sure the **Type** in the dropdown is set to **Deny**
+
+![DropFolderConfig2](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/d83e1bb6-6795-42b3-958c-82b41ad0a3dd)
