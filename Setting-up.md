@@ -39,3 +39,13 @@ If you want users to see a message each time they log into your server, then you
 ### **Shutting down the server**
 
 You can shutdown the server by pressing the **Shutdown Server** button. Doing so will send a message to all connected clients that the server is going offline so they can gracefully unmount any mounted shares.
+
+### **Creating a "Drop Folder"**
+
+It is possible to set permissions on a folder so that users can drop files onto it to upload them to the server, but will not have access to view the folder's contents. To setup, from Windows File Explorer:
+- Select the folder you wish to become a drop folder, then right-click and select Properties
+- Select the user or group you wish limit actions on this folder to only writing
+- Select Advanced
+- Then, set the permissions like the example below 
+
+![DropFolderConfig](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0dc5f541-7d33-45f9-8793-6db877456447)
