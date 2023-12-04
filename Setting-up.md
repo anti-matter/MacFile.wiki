@@ -1,6 +1,8 @@
 ### Installing the server
 
-To install or upgrade, unzip the file you downloaded from the release section, navigate to the unzipped folder and run `install.cmd`. The install script will elevate to administrative privileges so it can install the package in the `Program Files (x86)` folder on your primary drive.
+To install or upgrade, unzip the file you downloaded from the release section, navigate to the unzipped folder and run (double click) `install.cmd`. The install script will elevate to administrative privileges so it can install the package in the `Program Files (x86)` folder on your primary drive as well as install the necessary components to enable PerfMon counters and Event Viewer output.
+
+Once the install script completes, double-click the new server icon on your desktop to start the server application.
 
 If you wish to uninstall the application, you can do so easily by running the batch file located in the folder with the '-u' switch. e.g. `install -u`
 
