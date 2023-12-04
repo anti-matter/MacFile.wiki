@@ -27,7 +27,7 @@ To access shares you have shared out using the Personal AFP Server, open the Cho
 
 ![chooser_ip](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0b327184-eecb-4172-908f-80ebc4652418)
 
-Enter your credentials.
+Enter the credentials for a Windows user account. It is recommended that you create an account specifically for logging into the server from a Mac. Remember you will be using old technology for encrypting your passwords between the Mac and this AFP Server.
 
 ![chooser](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/8477b26f-26b2-4047-81a6-38e0a11e0415)
 
