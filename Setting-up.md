@@ -1,6 +1,8 @@
 ### Installing the server
 
-To install, just open the **AFP Server Installer.exe** file you downloaded from the release section.
+To install or upgrade, unzip the file you downloaded from the release section, navigate to the unzipped folder and run `install.cmd`. The install script will elevate to administrative privileges so it can install the package in the `Program Files (x86)` folder on your primary drive.
+
+If you wish to uninstall the application, you can do so easily by running the batch file located in the folder with the '-u' switch. e.g. `install -u`
 
 _NOTE: you will require administrative privileges to install the server as well as each time you start the application thereafter._
 
