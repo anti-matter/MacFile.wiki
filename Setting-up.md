@@ -32,8 +32,6 @@ _NOTE: It is HIGHLY recommended that you do NOT use Cleartext authentication on 
 
 _NOTE: Starting with Windows 10 build 1709, network guest access is disabled. This means that the **Enable guests to login** checkbox does not work and guests cannot logon, even if the box is checked._
 
-_NOTE: Windows no longer allows non-admin remote users to have write access. This means that only users who have admin privileges have both read AND write access to any file share._
-
 If you wish to limit the number of simultaneous connections, just enter the desired maximum connections in the **Maximum simultaneous** edit box. Entering 0 will make the connections allowed unlimited.
 
 ### **Login Messages**
