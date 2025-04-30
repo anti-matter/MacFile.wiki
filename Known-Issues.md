@@ -17,5 +17,7 @@ Renaming files and directories to long names: For files with long names (longer 
 ## Tested Mac Clients
 Tested Clients: This server has only been tested with MacOS 7.5.3, 7.6, 8.0, 8.1, 9.2.1, MacOS X 10.4 & 10.5 clients. Please let me know if any other clients work (or don't). For 68K machines, all OS versions were tested with AppleShare Client 3.7.1 and OpenTransport 1.3.
 
+Additionally, [AppleShare IP Browser](https://github.com/anti-matter/AppleShare-IP-Browser), a file browser designed to run on all classic macs using System 7.0 or later and either MacTCP or OpenTransport, has be thoroughly tested.
+
 ## Changing Passwords
 There appears to be a bug in the MacOS X AppleShare client that prevents the changing of passwords when the password is expired. This is supposed to be allowed but I cannot find a way around it.
