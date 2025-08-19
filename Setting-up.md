@@ -18,7 +18,7 @@ Once the server has been installed, it should be automatically started. To confi
 
 When clicking on the AFP Server icon, the main configuration window will open.
 
-<img width="1125" height="570" alt="image" src="https://github.com/user-attachments/assets/3980cb5f-da71-4cf8-9ae2-5c55e571c8d3" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3980cb5f-da71-4cf8-9ae2-5c55e571c8d3" />
 
 Shared volumes that appear to Mac clients are actually just folders designated as AFP shares on the Windows server. To share a new folder, click **New** and choose the folder you want to share in the selection dialog. To remove, just select the share in the share list and press the **Remove** button.
 
