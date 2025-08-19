@@ -6,7 +6,7 @@ To configure which files should be converted when saving/reading is done in the 
 
 The server determines which files to convert based on the file's name extension (the letters following the dot `.` at the end of a file name. The default extensions are `.p;.cp;.cpp;.c;.hpp;.h;.txt`. To add additional extensions, just enter them at the end of the line and be sure all extensions are separated (delimited) by a semicolon `;`. Also, be sure to include the period in the extension (e.g. `.txt`).
 
-<img width="1125" height="570" alt="image" src="https://github.com/user-attachments/assets/64672231-f367-4958-b261-a02b167a9084" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/64672231-f367-4958-b261-a02b167a9084" />
 <br>
 <br>
 This feature was included primarily to better enable source control for coding projects of Classic Macintosh applications. The repository can exist and be managed on the Windows machine and the repo folder can be shared to Mac clients who can read, edit and save the files from the share. Source files can then be viewed online (e.g. on GitHub) with correct line terminations.
