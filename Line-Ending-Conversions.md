@@ -2,7 +2,19 @@
 
 Beginning with version 2.1, admins can configure the server to automatically convert classic MacOS line endings to/from Unix line endings when text files are saved to, or read from, the server. Classic MacOS uses carriage returns (CR) to signify new lines, while Unix systems use the linefeed (LF) character. If you save a file to the server using the Classic MacOS CR line terminations, files will be generally unviewable on Windows or Unix systems. This holds particularly true when viewing, editing, or comparing files in source control systems such as GitHub.
 
-**NOTE**: CRLF line endings are explicitly not supported. Ensure your git repo is set to checkout and check-in text files as using LF for line endings.
+CRLF line endings are explicitly not supported. Ensure your git repo is set to checkout and check-in text files as using LF for line endings. To configure line properly in your git repository, create a .gitattributes file at the root of your repository. It should look something like this:
+
+```
+# Ensure all text files use LF line endings
+* text eol=lf
+
+*.txt text eol=lf
+*.p text eol=lf
+*.c text eol=lf
+*.cp text eol=lf
+*.cpp text eol=lf
+*.rez text eol=lf
+```
 
 To configure which files should be converted when saving/reading is done in the main configuration window. See red highlighted area in the image below.
 
