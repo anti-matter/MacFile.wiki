@@ -18,7 +18,7 @@ Renaming files and directories to long names: For files with long names (longer 
 
 ## Cleartext passwords are limited to 8 characters
 
-The classic cleartext UAM carries a fixed 8-byte password field, so passwords longer than 8 characters are truncated and logins fail. This is a protocol limitation, not a server bug — use **DHCAST128** (encrypted, up to 64 characters) on clients that support it, or use a short password on a dedicated Mac-login account.
+The classic cleartext UAM carries a fixed 8-byte password field, so passwords longer than 8 characters are truncated and logins fail. This is a protocol limitation, not a server bug. If your Windows password is longer than 8 characters, either log in with **DHCAST128** from a Mac running **Mac OS 9 or later** (up to 64 characters), use the XOR-capable [AppleShare IP Browser](https://github.com/anti-matter/AppleShare-IP-Browser), or use a short password on a dedicated Mac-login account.
 
 ## Changing Passwords
 

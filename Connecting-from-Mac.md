@@ -8,19 +8,21 @@ On the Windows side, make sure the server is running, the share exists, and the 
 
 | Method | Clients | Notes |
 | --- | --- | --- |
-| **DHCAST128** | AppleShare Client 3.7.x (Mac OS 7.5+/8/9), Mac OS X, emulators | Encrypted password exchange. Recommended. Passwords up to 64 characters. |
-| **Cleartext** | Very old clients | Password sent in the clear — trusted networks only. Passwords longer than **8 characters are truncated**, so your Windows password must be ≤ 8 chars for cleartext logins. |
+| **DHCAST128** | **Mac OS 9 and later** (Mac OS X, emulators running Mac OS 9+) | Encrypted password exchange. Recommended. Passwords up to 64 characters. |
+| **Cleartext** | System 7 through Mac OS 8.x (and Mac OS 9+ without encryption) | Password sent in the clear — trusted networks only. Passwords longer than **8 characters are truncated**, so your Windows password must be ≤ 8 chars for cleartext logins. |
 | **Guest** (`No User Authent`) | Most clients | Only when **Allow guest access** is on; maps to the built-in Windows Guest account. Rarely works since Windows 10 1709 — prefer a real account. |
 | **XOR** | AppleShare IP Browser | Legacy Vigenère obfuscation; still accepted even when *Require encrypted login* is on. |
 
-You log in with a **Windows user account** (the server accepts `username` or `DOMAIN\username`). What you can see and do is governed by that account's NTFS permissions on the shared folder. If **Require encrypted login** is on in the server's Security card, cleartext and guest logins are refused — configure the client for DHCAST128.
+You log in with a **Windows user account** (the server accepts `username` or `DOMAIN\username`). What you can see and do is governed by that account's NTFS permissions on the shared folder.
+
+**DHCAST128 is supported by Mac OS 9 and later only.** System 7.x and Mac OS 8.x clients can log in with cleartext (or via the AppleShare IP Browser's XOR method). That means turning on **Require encrypted login** in the server's Security card makes the server unreachable to any Mac older than Mac OS 9 — leave it off if you have classic 7.x/8.x clients on the network.
 
 ## Classic Mac OS 8 / 9 (and 7.5+ with TCP/IP)
 
 1. Make sure TCP/IP is configured on the Mac (Control Panels → TCP/IP, connected via Ethernet or LocalTalk).
 2. Open the **Chooser** (Apple menu), pick **AppleShare** (AppleShare Client 3.7.x — the "AppleShare IP" icon).
 3. Click **Server IP Address…**, enter the Windows machine's IP (e.g. `192.168.1.50`), and press Enter. The server appears, showing its MacFile server icon.
-4. Enter your Windows username and password (choose the encrypted/DHCAST128 login if the client offers a choice).
+4. Enter your Windows username and password. Mac OS 9 uses the encrypted (DHCAST128) login; System 7.x/8.x clients log in with cleartext.
 5. Select the volume(s) you want to mount.
 
 ![chooser_ip](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0b327184-eecb-4172-908f-80ebc4652418)

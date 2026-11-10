@@ -18,8 +18,8 @@ Work top-to-bottom; the first sections solve most connection problems.
 ## Logon fails / bad username or password
 
 - You log in with a **Windows account** that exists on the Windows machine and has NTFS permission on the shared folder. `DOMAIN\user` also works.
-- **Cleartext truncation**: cleartext logins carry only the first **8 characters** of your password. If your Windows password is longer, either shorten the account's password, log in from a client that supports **DHCAST128** (recommended), or use the XOR-capable AppleShare IP Browser.
-- **Require encrypted login** is on: the server refuses cleartext and guest logins. Configure the client for encrypted (DHCAST128) authentication, or turn the option off.
+- **Cleartext truncation**: cleartext logins carry only the first **8 characters** of your password. If your Windows password is longer, either shorten the account's password, log in with **DHCAST128** from Mac OS 9 or later (recommended; up to 64 characters), or use the XOR-capable AppleShare IP Browser.
+- **Require encrypted login** is on: the server refuses cleartext and guest logins. Encrypted login exists only on **Mac OS 9 and later**, so System 7.x/Mac OS 8.x Macs cannot connect at all — turn the option off for those clients.
 - **Guest access** doesn't work as it used to: since Windows 10 build 1709, Windows itself blocks unauthenticated network access; the built-in Guest account is effectively unusable over the network. Create a normal (ideally dedicated, passwordless or simple-password) user for the Mac instead.
 - **Password expired**: changing an expired password from the Mac client is unreliable (see [Known Issues](Known-Issues)); change it on Windows.
 

@@ -60,10 +60,10 @@ User access to AFP shares is managed exactly like access to any Windows resource
 The **Security & Access** card provides three settings (see the [Configuration reference](Configuration) for details):
 
 - **Allow guest access** (off by default) — lets Macs connect with the *No User Authent* method, mapping to the built-in Windows Guest account. Note: since Windows 10 build 1709, network guest access is heavily restricted, so guest logons rarely work as intended; use a real account instead.
-- **Require encrypted login** (off by default) — refuses cleartext passwords from clients. AFP *file transfers* themselves are not encrypted; only the password exchange is.
+- **Require encrypted login** (off by default) — refuses cleartext passwords from clients. AFP *file transfers* themselves are not encrypted; only the password exchange is. Since encrypted (DHCAST128) login is only available on **Mac OS 9 and later**, leave this off if you connect Macs running System 7 or Mac OS 8.
 - **Maximum connections** (default 10, `0` = unlimited) — caps simultaneous Mac sessions.
 
-Supported authentication methods are **DHCAST128** (encrypted, recommended), **cleartext** (for the oldest clients — never on anything but a trusted network), **guest**, and **XOR** (used by the AppleShare IP Browser). Details per client: [Connecting from a Mac](Connecting-from-Mac).
+Supported authentication methods are **DHCAST128** (encrypted, recommended — Mac OS 9 and later), **cleartext** (System 7 through Mac OS 8.x — never on anything but a trusted network), **guest**, and **XOR** (used by the AppleShare IP Browser). Details per client: [Connecting from a Mac](Connecting-from-Mac).
 
 ## Login message
 

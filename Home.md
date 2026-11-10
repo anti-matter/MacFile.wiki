@@ -41,7 +41,7 @@ So, here we are today: a polished, Windows 11-ready Fluent-styled tray app shipp
 - **AFP 2.2 through 3.2** over TCP/IP (DSI, port 548). Each client negotiates its own version at login. AppleTalk is not supported.
 - Macintosh file "forks" (data and resource), Finder Info, and per-directory name mappings are stored in **NTFS alternate data streams** — files on disk stay normal Windows files.
 - Login names map to **Windows user accounts**; access is decided by ordinary NTFS ACLs. Mac clients can only do what you've allowed that Windows user to do.
-- Authentication: **DHCAST128** (encrypted passwords), **cleartext** (for very old clients; can be disabled server-wide), **guest**, and **XOR** (for the AppleShare IP Browser).
+- Authentication: **DHCAST128** (encrypted passwords; Mac OS 9 and later), **cleartext** (System 7–Mac OS 8.x; can be disabled server-wide), **guest**, and **XOR** (for the AppleShare IP Browser).
 - The server can maintain many simultaneous Mac connections; it is designed as a *personal* file server, so very large numbers of concurrent clients have not been exhaustively tested.
 - Windows integration: event-log entries, Performance Monitor counters, a Windows 11 Fluent configuration window (light/dark, per-monitor DPI).
 
