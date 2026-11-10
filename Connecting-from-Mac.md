@@ -25,11 +25,11 @@ You log in with a **Windows user account** (the server accepts `username` or `DO
 4. Enter your Windows username and password. Mac OS 9 uses the encrypted (DHCAST128) login; System 7.x/8.x clients log in with cleartext.
 5. Select the volume(s) you want to mount.
 
-![chooser_ip](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0b327184-eecb-4172-908f-80ebc4652418)
+![chooser_ip](https://github.com/anti-matter/MacFile/assets/6510597/0b327184-eecb-4172-908f-80ebc4652418)
 
-![chooser](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/8477b26f-26b2-4047-81a6-38e0a11e0415)
+![chooser](https://github.com/anti-matter/MacFile/assets/6510597/8477b26f-26b2-4047-81a6-38e0a11e0415)
 
-![volumes](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/de83bdab-4fa7-4d3b-a02e-9ee7c1084274)
+![volumes](https://github.com/anti-matter/MacFile/assets/6510597/de83bdab-4fa7-4d3b-a02e-9ee7c1084274)
 
 ### 680x0 Macs (SE/30, Color Classic, Quadra…)
 

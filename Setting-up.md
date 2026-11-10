@@ -2,7 +2,7 @@
 
 ## Installing
 
-Grab the latest release from the [Releases page](https://github.com/anti-matter/Windows_AFP_Server/releases). There are two ways to install:
+Grab the latest release from the [Releases page](https://github.com/anti-matter/MacFile/releases). There are two ways to install:
 
 ### MSI installer (recommended)
 
@@ -81,16 +81,16 @@ Click **Shut Down** (or use the tray menu) to stop the server. Connected Macs ar
 
 You can set NTFS permissions so users can drop files onto a share to upload them, but cannot view what others have uploaded. On the Mac, Finder shows it as the classic drop folder — a folder with a belt and downward arrow:
 
-![dropfolder](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/8973c6fa-f805-4f56-896a-1e6b668678d0)
+![dropfolder](https://github.com/anti-matter/MacFile/assets/6510597/8973c6fa-f805-4f56-896a-1e6b668678d0)
 
 To set it up from Windows File Explorer:
 
 - Right-click the folder → **Properties** → **Security** → **Advanced** → **Add**, then check **Show advanced permissions**.
 - Add a **Deny** entry for the user or group as in the example below — deny *List folder / read data* and the read permissions, while leaving write/create allowed.
 
-![DropFolderConfig](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0dc5f541-7d33-45f9-8793-6db877456447)
+![DropFolderConfig](https://github.com/anti-matter/MacFile/assets/6510597/0dc5f541-7d33-45f9-8793-6db877456447)
 
-![DropFolderConfig2](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/d83e1bb6-795-42b3-958c-82b41ad0a3dd)
+![DropFolderConfig2](https://github.com/anti-matter/MacFile/assets/6510597/d83e1bb6-795-42b3-958c-82b41ad0a3dd)
 
 ## Next steps
 

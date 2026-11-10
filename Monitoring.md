@@ -6,7 +6,7 @@ The server reports through the two standard Windows channels: **Performance Moni
 
 Open **Performance Monitor** (Windows Tools → Performance Monitor), pick *Add (Ctrl+N)*, and expand **AfpServer Counters** (multiple instances — one per active connection, plus totals).
 
-![afp_perfmon](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/9dfdac04-f39a-4aa2-8364-05e0f3db40ac)
+![afp_perfmon](https://github.com/anti-matter/MacFile/assets/6510597/9dfdac04-f39a-4aa2-8364-05e0f3db40ac)
 
 | Counter | Meaning |
 | --- | --- |
@@ -21,7 +21,7 @@ The live connection count is also visible without PerfMon: the configuration win
 
 Open **Event Viewer** (Windows Tools) and look in **Windows Logs → Application** for entries with source **AFPServer**.
 
-![afp_eventvwr](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/70cd9496-ec95-4279-8bec-b6a5b4d6f04f)
+![afp_eventvwr](https://github.com/anti-matter/MacFile/assets/6510597/70cd9496-ec95-4279-8bec-b6a5b4d6f04f)
 
 | Event | Level | Message |
 | --- | --- | --- |

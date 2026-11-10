@@ -2,7 +2,7 @@
 
 **MacFile** — a free Apple Filing Protocol (AFP 2.2–3.2) file server for **Windows 10/11 (x64)** — lets vintage Macintosh clients (System 7 through Mac OS 9, Mac OS X, SheepShaver, BasiliskII) access Windows shared folders over TCP/IP (port 548). *MacFile was called **Personal AFP Server** before version 2.4.5; the rename is branding only, and 2.4.5 installs upgrade older ones in place.*
 
-Get it from the [Releases page](https://github.com/anti-matter/Windows_AFP_Server/releases) as an MSI installer (`MacFile-<version>.msi`) or a zip (`MacFile-<version>.zip`). MIT licensed.
+Get it from the [Releases page](https://github.com/anti-matter/MacFile/releases) as an MSI installer (`MacFile-<version>.msi`) or a zip (`MacFile-<version>.zip`). MIT licensed.
 
 ## Quick start
 

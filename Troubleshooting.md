@@ -48,4 +48,4 @@ This is a client-side AppleShare bug, not fixable server-side. Use System 7.5.x 
 
 - Check the [Known Issues](Known-Issues) page first.
 - Look at **Event Viewer → Windows Logs → Application** (source *AFPServer*) for logon/timeout/error entries.
-- Reproduce and file a report on [GitHub Issues](https://github.com/anti-matter/Windows_AFP_Server/issues) with: server version (About box), Windows version, Mac client + OS + AppleShare client version, and the authentication method used.
+- Reproduce and file a report on [GitHub Issues](https://github.com/anti-matter/MacFile/issues) with: server version (About box), Windows version, Mac client + OS + AppleShare client version, and the authentication method used.
