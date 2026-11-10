@@ -1,12 +1,12 @@
-# Personal AFP Server
+# MacFile
 
-An Apple Filing Protocol (AFP 2.2–3.2) file server for **Windows 10/11 (x64)** that lets vintage Macintosh clients — System 7 through Mac OS 9, Mac OS X, SheepShaver, and BasiliskII — access Windows shared folders over TCP/IP (port 548).
+**MacFile** — a free Apple Filing Protocol (AFP 2.2–3.2) file server for **Windows 10/11 (x64)** — lets vintage Macintosh clients (System 7 through Mac OS 9, Mac OS X, SheepShaver, BasiliskII) access Windows shared folders over TCP/IP (port 548). *MacFile was called **Personal AFP Server** before version 2.4.5; the rename is branding only, and 2.4.5 installs upgrade older ones in place.*
 
-The current release is **2.4.4**. Get it from the [Releases page](https://github.com/anti-matter/Windows_AFP_Server/releases) as an MSI installer or a zip. MIT licensed.
+Get it from the [Releases page](https://github.com/anti-matter/Windows_AFP_Server/releases) as an MSI installer (`MacFile-<version>.msi`) or a zip (`MacFile-<version>.zip`). MIT licensed.
 
 ## Quick start
 
-1. **Install**: run `AfpServerInstaller-<version>.msi` (recommended), or unzip `PersonalAfpServer-<version>.zip` and run `install.cmd` once as Administrator.
+1. **Install**: run `MacFile-<version>.msi` (recommended), or unzip `MacFile-<version>.zip` and run `install.cmd` once as Administrator.
 2. **Share a folder**: the configuration window opens automatically after launch — click **Add Share**, pick a Windows folder, done.
 3. **Connect from your Mac**: open the Chooser (classic Mac OS) or *Go → Connect to Server* (Mac OS X, `afp://<windows-ip>`), enter a Windows username and password, and mount the volume.
 
@@ -29,7 +29,7 @@ That's it. The server keeps running in the system tray after you close the windo
 
 In the mid-late 90's I worked at Microsoft in the Windows Networking division as a tester on a product called Services for Macintosh (SFM). SFM was only available on Windows Server, so it was generally out of reach of everyday users so they could share files easily between their Macs and Windows machines.
 
-I always wanted a simple server solution so I could share files between my own Windows and Mac clients. So, years later, I started development on a user-mode solution that would provide personal file sharing between the two platforms simply by launching an app on Windows. This Personal AFP Server was written from the ground up, starting from scratch spanning decades of on-and-off development.
+I always wanted a simple server solution so I could share files between my own Windows and Mac clients. So, years later, I started development on a user-mode solution that would provide personal file sharing between the two platforms simply by launching an app on Windows. This server (back then called "Personal AFP Server") was written from the ground up, starting from scratch spanning decades of on-and-off development.
 
 I got it generally working well enough to meet my needs, but after a while it just sat around and I didn't even use it anymore. Recently however, I got back into the Retro/Classic Macintosh scene and realized I needed it again, so I resurrected the project. The codebase needed modernization and updating and many bugs needed to be addressed.
 

@@ -6,18 +6,18 @@ Grab the latest release from the [Releases page](https://github.com/anti-matter/
 
 ### MSI installer (recommended)
 
-Run `AfpServerInstaller-<version>.msi`. The installer elevates to administrative privileges and:
+Run `MacFile-<version>.msi`. The installer elevates to administrative privileges and:
 
-- installs the server into **Program Files** (64-bit) — since 2.3.0 the server is x64-only;
+- installs the server into **`Program Files\MacFile`** (64-bit) — since 2.3.0 the server is x64-only;
 - registers the Windows **event-log** and **Performance Monitor** providers;
-- opens **inbound TCP 548** in Windows Defender Firewall ("Personal AFP Server (TCP 548)") so Mac clients can connect on a freshly installed machine with no manual firewall rules;
+- opens **inbound TCP 548** in Windows Defender Firewall ("MacFile (TCP 548)") so Mac clients can connect on a freshly installed machine with no manual firewall rules;
 - creates a Start Menu shortcut.
 
 Installing a newer version over an older one upgrades it in place. To uninstall, use the usual *Installed apps* page in Windows Settings — the firewall rule and providers are removed with it.
 
 ### Zip distribution
 
-Unzip `PersonalAfpServer-<version>.zip` wherever you like, then run `install.cmd` **once as Administrator** — it registers the event-log and PerfMon providers and creates the same firewall rule. Then launch `AfpServer.exe`. (You can undo this later with `install.cmd -u`.)
+Unzip `MacFile-<version>.zip` wherever you like, then run `install.cmd` **once as Administrator** — it registers the event-log and PerfMon providers and creates the same firewall rule. Then launch `AfpServer.exe`. (You can undo this later with `install.cmd -u`.)
 
 _NOTE: The application requests administrator privileges each time it starts (its manifest requires elevation). Administrative rights are needed for the firewall/provider registration; the server itself runs per-user._
 
@@ -34,13 +34,13 @@ To start the server every time Windows boots, add a shortcut to `AfpServer.exe` 
 
 The configuration window opens automatically whenever you start the server interactively. It also shows the live status of the server: a status pill reading **Running · N client(s)**, updated as Macs connect and disconnect.
 
-<img width="1012" height="908" alt="The Personal AFP Server configuration window" src="https://github.com/user-attachments/assets/7bb80ab6-6f30-4136-8d5c-249a4ccdae03" />
+<img width="1012" height="908" alt="The MacFile configuration window" src="https://github.com/user-attachments/assets/7bb80ab6-6f30-4136-8d5c-249a4ccdae03" />
 
 The server lives in the **system tray** after the window is closed:
 
 - **Closing the window never stops the server** — it saves your settings and hides to the tray.
 - **Click** the tray icon (or double-click it) to bring the window back.
-- The **right-click menu** offers *Open Personal AFP Server*, *Send Message…*, and *Shut Down Server*.
+- The **right-click menu** offers *Open MacFile*, *Send Message…*, and *Shut Down Server*.
 - **Only one instance** runs per Windows session: launching the app again simply brings the already-running server's window to the front — it never starts a second server or interrupts connected Macs.
 
 ## Sharing folders to Mac clients

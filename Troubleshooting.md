@@ -4,13 +4,13 @@ Work top-to-bottom; the first sections solve most connection problems.
 
 ## Mac can't see / can't connect to the server
 
-1. **Is the server running?** Look for the tray icon (tooltip *Personal AFP Server — Running · N client(s)*) or open the configuration window. Closing the window hides the server to the tray; **Shut Down** actually stops it.
+1. **Is the server running?** Look for the tray icon (tooltip *MacFile — Running · N client(s)*) or open the configuration window. Closing the window hides the server to the tray; **Shut Down** actually stops it.
 2. **Is TCP 548 listening?** In a command prompt on Windows:
    ```
    netstat -an | findstr :548
    ```
    You should see `LISTENING`. If not, the server isn't running (or an earlier instance died).
-3. **Firewall.** The installers create the inbound rule *Personal AFP Server (TCP 548)*. If you moved the install folder, rebuilt from source, or deleted the rule, run `install.cmd` (elevated) from the server folder once, or add the rule manually for `AfpServer.exe`, TCP 548 inbound. Third-party/antivirus firewalls must also allow it. Note: if you copy files to a *different* folder and run from there, the rule still points at the old path.
+3. **Firewall.** The installers create the inbound rule *MacFile (TCP 548)*. If you moved the install folder, rebuilt from source, or deleted the rule, run `install.cmd` (elevated) from the server folder once, or add the rule manually for `AfpServer.exe`, TCP 548 inbound. Third-party/antivirus firewalls must also allow it. Note: if you copy files to a *different* folder and run from there, the rule still points at the old path.
 4. **Network reachability.** From the Mac, ping the Windows machine's IP. Classic Mac OS TCP/IP and Windows must be on the same subnet (or routed). The Mac must be using TCP/IP — not AppleTalk.
 5. **Windows firewall profile.** The rule covers all profiles (Domain/Private/Public), but if your network profile changed to *Public*, Windows can block even allowed rules for some apps — set the home network to *Private*.
 6. **Don't use the machine name if name resolution is flaky.** In the Chooser use **Server IP Address…** with the numeric IP.

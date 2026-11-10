@@ -40,7 +40,7 @@ This includes the share list (each share's path and read-only flag), security to
 
 ## Network
 
-- **Port**: TCP **548** (AFP/DSI). Both installers create the inbound firewall rule *Personal AFP Server (TCP 548)* for all network profiles; `install.cmd -u` removes it.
+- **Port**: TCP **548** (AFP/DSI). Both installers create the inbound firewall rule *MacFile (TCP 548)* for all network profiles; `install.cmd -u` removes it.
 - **Server name**: the Windows **computer name** — this is what appears in the Mac's Chooser / Connect to Server.
 - **Protocols**: AFP 2.2, 3.0, 3.1, 3.2 over TCP/IP. Each client negotiates its version and its User Authentication Method (DHCAST128, cleartext, guest, or XOR) at login. No AppleTalk, no AFP-over-IPX.
 
